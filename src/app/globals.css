@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg-primary: #1A0A0A;
+  --color-bg-secondary: #241410;
+  --color-bg-card: rgba(255, 255, 255, 0.04);
+  --color-accent-red: #B83B2E;
+  --color-accent-gold: #C9A96E;
+  --color-accent-gold-light: #E0C88A;
+  --color-text-primary: #F5EDE0;
+  --color-text-muted: rgba(245, 237, 224, 0.55);
+  --color-border: rgba(245, 237, 224, 0.08);
+  --font-mincho: var(--font-shippori-mincho);
+  --font-gothic: var(--font-zen-kaku);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(32px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes loading-fade-out {
+  0% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; pointer-events: none; }
+}
+
+@keyframes steam {
+  0%, 100% { transform: translateY(0) scaleX(1); opacity: 0; }
+  15% { opacity: 0.6; }
+  50% { transform: translateY(-28px) scaleX(1.3); opacity: 0.3; }
+  100% { transform: translateY(-48px) scaleX(0.8); opacity: 0; }
+}
+
+@keyframes gentle-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(185, 59, 46, 0.4); }
+  50% { box-shadow: 0 0 0 10px rgba(185, 59, 46, 0); }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out both;
+}
+
+.animate-loading-out {
+  animation: loading-fade-out 2.8s ease-in-out forwards;
+}
+
+.animate-steam {
+  animation: steam 3s ease-in-out infinite;
+}
+
+.animate-pulse-cta {
+  animation: gentle-pulse 2.5s ease-in-out infinite;
+}
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-accent-red);
+  border-radius: 3px;
+}

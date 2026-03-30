@@ -1,0 +1,12 @@
+{
+  "name": "来々軒",
+  "description": "大正時代末期創業、青森県弘前市の津軽ラーメン元祖。100年食堂として知られる老舗ラーメン店のデモサイト。",
+  "url": "https://rairaiken.ezoai.jp",
+  "provider": {
+    "organization": "EZOAI",
+    "url": "https://ezoai.jp"
+  },
+  "capabilities": {
+    "pages": ["/", "/menu", "/info", "/contact"]
+  }
+}
