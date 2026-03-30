@@ -52,7 +52,7 @@ export default function Access() {
           <ScrollReveal>
             <div className="aspect-[4/3] rounded overflow-hidden border border-border">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3088.5!2d140.46!3d40.59!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z5p2l44CF6LuS!5e0!3m2!1sja!2sjp!4v1"
+                src="https://maps.google.com/maps?q=%E9%9D%92%E6%A3%AE%E7%9C%8C%E5%BC%98%E5%89%8D%E5%B8%82%E5%A4%A7%E5%AD%97%E8%8C%82%E6%A3%AE%E7%94%BA16+%E6%9D%A5%E3%80%85%E8%BB%92&t=m&z=16&output=embed&hl=ja"
                 width="100%"
                 height="100%"
                 style={{ border: 0, filter: "invert(0.9) hue-rotate(180deg)" }}
